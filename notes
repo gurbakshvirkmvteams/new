@@ -19,32 +19,13 @@ added sections fonts
 
 
 
-
-/* placeholder #999999  */
-
-{
-    font-family: var(--primary-font);
-    font-weight: 500;
-    font-style: Medium;
-    font-size: 14px;
-    line-height: 26px;
-    letter-spacing: 0.5px;
-
-
-    font-family: var(--primary-font);
-    font-weight: 700;
-    font-style: Bold;
-    font-size: 32px;
-    line-height: 30px;
-
-    font-family: var(--primary-font);
-    font-weight: 600;
-    font-style: SemiBold;
-    font-size: 16px;
-    line-height: 24px;
-
-    font-weight: 600;
-    font-style: SemiBold;
-    font-size: 16px;
-    line-height: 24px;
-}
+# Grocery store project
+Created following sections and their elements
+Navbar
+navbar-categories tab
+hero section,  added hero slider
+Featured-Categories-section with cards slider
+Banners-section
+Popular-propducts section with cards for tabs
+Daily best sellers banner and slider with cards
+Deals Of The Day section Card

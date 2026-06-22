@@ -19,6 +19,8 @@
     --body-p-color: #253D4E;
     --card-small-p: #ADADAD;
     --sub-heading-underline: #BCE3C9;
+    --buttons-shadow: 5px 5px 15px 0px #0000000D;
+
 }
 
 button,
@@ -51,18 +53,19 @@ ul li {
     margin: 0 auto;
 }
 
-.hero-heading {
+.hero h1 {
     font-family: var(--primary-font);
     font-weight: 700;
     font-style: Bold;
     font-size: 72px;
     line-height: 72px;
+    color: var(--body-p-color);
 }
 
 .nav-items {
     font-family: var(--primary-font);
     font-weight: 700;
-    font-style: Bold;
+    /* font-style: Bold; */
     font-size: 16px;
     line-height: 26px;
 }
@@ -75,12 +78,13 @@ ul li {
     color: var(--small-p-color);
 }
 
+
 .top-bar-banner-text {
     font-family: var(--secondary-font);
     font-weight: 700;
     font-style: Bold;
     font-size: 14px;
-    line-height: 10px;
+    /* line-height: 10px; */
     letter-spacing: 0%;
     color: var(--primary-color-green);
 }
@@ -94,6 +98,14 @@ ul li {
     letter-spacing: 0.5px;
 }
 
+.section-heading {
+    font-family: var(--primary-font);
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    color: var(--body-p-color);
+}
+
 /* top info bar  */
 .top-info-bar {
     padding: 10px 0;
@@ -105,41 +117,9 @@ ul li {
     padding: 0 9px;
     border-right: 1px solid #DEDFE2;
 }
-
-.top-info-bar>div {
+.top-info-bar>div{
     justify-content: space-between;
 }
+.top-info-bar-contact{
 
-.top-info-bar-contact {}
-
-
-/* category -card  */
-.category-card {
-    min-height: 180px;
-    border-radius: var(--sections-border-radius);
-    background-color: rgba(254, 239, 234, 1);
-    border: 1px solid rgba(244, 246, 250, 1);
-    padding: 21px 0 19px 0;
-    flex-direction: column;
-    text-align: center;
-}
-/* .banner-card {
-    width: 100%;
-    max-width: 516px;
-    min-height: 302px;
-    border-radius: var(--sections-border-radius);
-    background-image: url('assets/onion.png');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-} */
-.banner-card {
-    width: 100%;
-    max-width: 516px;
-    aspect-ratio: 16 / 9;
-    border-radius: var(--sections-border-radius);
-    background-image: url('assets/onion.png');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
 }
